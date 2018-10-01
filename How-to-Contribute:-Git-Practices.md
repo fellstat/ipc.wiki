@@ -24,7 +24,7 @@ when you are finished with your branch (either because it has been merged into m
 ### Synch up R documentation
 Documentation is written automatically by roxygen2. do not edit `.Rd` files manually. Make sure these are up to date with
 ```
-roxygen2::roxygenize('.', roclets='rd')
+roxygen2::roxygenize('.')
 ```
 
 ### Review your edits
