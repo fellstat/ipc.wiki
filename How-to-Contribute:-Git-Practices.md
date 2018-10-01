@@ -83,3 +83,11 @@ git remote add upstream https://github.com/fellstat/ipc.git
 git fetch upstream
 git pull upstream master
 ```
+
+## Issues and Bugs
+
+Issues and bugs should be reported through the github.com issue tracking system.
+
+## Support
+
+If you need support for the use of this package, please contact the author.
