@@ -73,7 +73,7 @@ Now you are ready to merge into master, but **don't do it**. Instead, go to your
 
 Don't worry, you can't break anything by making a pull request. No changes to master will be made until the change has been reviewed.
 
-## Non-ipc contributors
+## Non-fellstat contributors
 
 External collaborators should fork the ``fellstat/ipc`` repository though the github UI. And do development on their forked repository. When your changes are ready, file a pull request to ``fellstat/ipc``.
 
