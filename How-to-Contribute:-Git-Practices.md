@@ -1,3 +1,25 @@
+## External contributors
+
+External collaborators should fork the ``fellstat/ipc`` repository though the github UI. And do development on their forked repository. When your changes are ready, file a pull request to ``fellstat/ipc``.
+
+Before you file a pull request, make sure your repo is up to date with the ``fellstat/ipc`` repo and follow all the steps in the **Incorporating changes into master** section below.
+```
+git remote add upstream https://github.com/fellstat/ipc.git
+git fetch upstream
+git pull upstream master
+```
+
+## Issues and Bugs and Support
+
+Issues and bugs should be reported by creating a github issue. The best way to get support is to create an issue.
+
+[https://github.com/fellstat/ipc/issues](https://github.com/fellstat/ipc/issues)
+
+## Support
+
+If you need support for the use of this package, please contact the author.
+
+
 ##  Creating your own branch
 
 All active development should happen on your own branch, **not** on master. Create a new branch on your local machine with:
@@ -73,21 +95,3 @@ Now you are ready to merge into master, but **don't do it**. Instead, go to your
 
 Don't worry, you can't break anything by making a pull request. No changes to master will be made until the change has been reviewed.
 
-## Non-fellstat contributors
-
-External collaborators should fork the ``fellstat/ipc`` repository though the github UI. And do development on their forked repository. When your changes are ready, file a pull request to ``fellstat/ipc``.
-
-Before you file a pull request, make sure your repo is up to date with the ``fellstat/ipc`` repo and follow all the steps in the **Incorporating changes into master** section.
-```
-git remote add upstream https://github.com/fellstat/ipc.git
-git fetch upstream
-git pull upstream master
-```
-
-## Issues and Bugs
-
-Issues and bugs should be reported through the github.com issue tracking system.
-
-## Support
-
-If you need support for the use of this package, please contact the author.
