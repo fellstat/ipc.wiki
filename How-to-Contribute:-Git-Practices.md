@@ -11,13 +11,10 @@ git pull upstream master
 
 ## Issues and Bugs and Support
 
-Issues and bugs should be reported by creating a github issue. The best way to get support is to create an issue.
+Issues and bugs should be reported by creating a github issue. The best way to get support is to create an issue, or contact the author at ian@fellstat.com.
 
 [https://github.com/fellstat/ipc/issues](https://github.com/fellstat/ipc/issues)
 
-## Support
-
-If you need support for the use of this package, please contact the author.
 
 
 ##  Creating your own branch
